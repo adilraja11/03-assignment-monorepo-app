@@ -3,9 +3,9 @@ services:
     image: postgres:16
     restart: always
     environment:
-      - POSTGRES_DB=postgres
-      - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=monorepoapp
+      - POSTGRES_USER=monorepoapp
+      - POSTGRES_PASSWORD=monorepoapp
     ports:
       - "15432:5432"
 

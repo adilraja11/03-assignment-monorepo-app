@@ -1,4 +1,4 @@
-export const QUEUE_NAME = "research";
+export const JOB_APPLICATION_TRACKER_QUEUE_NAME = "job-application-tracker";
 
 export const connection = {
   host: "localhost",

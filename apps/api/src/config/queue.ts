@@ -1,6 +1,6 @@
 import { Queue } from "bullmq";
-import { connection, QUEUE_NAME } from "./queue-connection.js";
+import { connection, JOB_APPLICATION_TRACKER_QUEUE_NAME } from "./queue-connection.js";
 
-export const researchQueue = new Queue(QUEUE_NAME, {
+export const jobApplicationTrackerQueue = new Queue(JOB_APPLICATION_TRACKER_QUEUE_NAME, {
   connection: connection,
 });
