@@ -1,5 +1,8 @@
 
 @import "tailwindcss";
+@plugin "daisyui" {
+  themes: business --default
+}
 
 * {
   box-sizing: border-box;

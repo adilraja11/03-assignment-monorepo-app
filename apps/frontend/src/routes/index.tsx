@@ -37,7 +37,7 @@ function Home() {
           className="block outline-none w-full"
         />
         <button
-          className="bg-black text-white font-semibold rounded-full px-4 py-2"
+          className="btn btn-primary rounded-lg"
           onClick={() => {
             send(input);
           }}
